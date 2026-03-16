@@ -1,0 +1,72 @@
+[
+  {
+    "service": "Apple TV+",
+    "date": "2026-03-15",
+    "screens_to_cancel": 2,
+    "tactics": ["retention_offer", "hidden_cancel"],
+    "notes": "Offered 54% off for 2 months ($5.99/mo then back to $12.99). Cancel button was less prominent than 'Redeem' offer button."
+  },
+  {
+    "service": "Parallels Desktop",
+    "date": "2026-03-15",
+    "screens_to_cancel": 1,
+    "tactics": [],
+    "notes": "Clean cancellation. Simple confirm dialog with no retention tactics. Rare."
+  },
+  {
+    "service": "ChatGPT Plus",
+    "date": "2026-03-15",
+    "screens_to_cancel": 2,
+    "tactics": ["retention_offer"],
+    "notes": "Offered one free month of Plus. 'Keep Plus for free' button was more prominent than 'Cancel subscription' link."
+  },
+  {
+    "service": "Uber One",
+    "date": "2026-03-15",
+    "screens_to_cancel": 3,
+    "tactics": ["forced_survey", "pause_redirect", "retention_offer", "hidden_cancel"],
+    "notes": "Screen 1: Forced survey (must pick reason before cancel button activates). Screen 2: 'Pause instead?' with prominent Pause button, small 'No thanks' link. Screen 3: 90% off for 3 months ($3.00). Cancel link de-emphasized below prominent 'Claim offer' button."
+  },
+  {
+    "service": "Fubo TV (via Roku)",
+    "date": "2026-03-15",
+    "screens_to_cancel": 2,
+    "tactics": ["forced_survey"],
+    "notes": "Roku cancellation flow. Required selecting a reason from checkbox list before Continue button worked. Redirected to offers page after cancellation."
+  },
+  {
+    "service": "Crunchyroll (via Roku)",
+    "date": "2026-03-15",
+    "screens_to_cancel": 1,
+    "tactics": [],
+    "notes": "Clean Roku cancellation. Simple confirm dialog."
+  },
+  {
+    "service": "Paramount+ with SHOWTIME (via Roku)",
+    "date": "2026-03-15",
+    "screens_to_cancel": 1,
+    "tactics": [],
+    "notes": "Clean Roku cancellation. Simple confirm dialog."
+  },
+  {
+    "service": "Disney+ / Hulu Bundle",
+    "date": "2026-03-15",
+    "screens_to_cancel": 3,
+    "tactics": ["retention_offer", "pause_redirect", "guilt_trip", "hidden_cancel"],
+    "notes": "Screen 1: 20% off offer + pause option. Cancel button less prominent than 'GET OFFER' and 'Pause Subscription'. Screen 2: Full grid of show thumbnails with guilt trip 'Don't miss these recommendations'. Cancel button at bottom right, Keep button more prominent. Screen 3: Final confirmation."
+  },
+  {
+    "service": "Adobe Creative Cloud Pro",
+    "date": "2026-03-15",
+    "screens_to_cancel": 2,
+    "tactics": ["retention_offer", "guilt_trip", "multi_screen"],
+    "notes": "Screen 1: Listed everything you'll lose (apps, Acrobat features, fonts, portfolio). Screen 2: Three retention offers (free for 90 days, 25% off, switch to cheaper plan). Confirm Cancellation button was small red outline, less prominent than offer buttons."
+  },
+  {
+    "service": "DoorDash DashPass",
+    "date": "2026-03-15",
+    "screens_to_cancel": null,
+    "tactics": ["mobile_only"],
+    "notes": "Cannot cancel on web at all. Account pages return 404. DashPass settings page returns 404. Must use mobile app to cancel. Classic dark pattern — web sign-up, app-only cancellation."
+  }
+]
